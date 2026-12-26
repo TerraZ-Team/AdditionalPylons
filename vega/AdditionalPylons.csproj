@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>2.0.0</Version>
+    <VegaRoot Condition="'$(VegaRoot)' == ''">$(MSBuildThisFileDirectory)../../Vega</VegaRoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(VegaRoot)/src/Vega.PluginSdk/Vega.PluginSdk.csproj" />
+    <Compile Include="../src/Permissions.cs" Link="Permissions.cs" />
+  </ItemGroup>
+</Project>
